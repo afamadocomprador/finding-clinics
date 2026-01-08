@@ -1,0 +1,66 @@
+
+import { Clinic } from './types';
+
+export const CLINICS: Clinic[] = [
+  {
+    id: '1',
+    name: 'Clínica DKV Centro',
+    address: 'Calle Mayor 12, 1º B',
+    postalCode: '28013',
+    city: 'Madrid',
+    phone: '915 223 344',
+    lat: 45,
+    lng: 50,
+  },
+  {
+    id: '2',
+    name: 'Odontología Avanzada Lopez',
+    address: 'Av. de América 45',
+    postalCode: '28002',
+    city: 'Madrid',
+    phone: '914 567 788',
+    lat: 25,
+    lng: 20,
+  },
+  {
+    id: '3',
+    name: 'Centro Dental Sol',
+    address: 'Puerta del Sol 5, 2º Izq',
+    postalCode: '28013',
+    city: 'Madrid',
+    phone: '915 555 555',
+    lat: 65,
+    lng: 75,
+  },
+  {
+    id: '4',
+    name: 'Clínica Smile Design',
+    address: 'Calle de Goya 89',
+    postalCode: '28001',
+    city: 'Madrid',
+    phone: '914 444 444',
+    lat: 30,
+    lng: 80,
+    featured: true,
+  },
+  {
+    id: '5',
+    name: 'Dental Castellana',
+    address: 'Paseo de la Castellana 200',
+    postalCode: '28046',
+    city: 'Madrid',
+    phone: '914 888 222',
+    lat: 15,
+    lng: 60,
+  },
+  {
+    id: '6',
+    name: 'Clínica Dental Norte',
+    address: 'Calle de Bravo Murillo 120',
+    postalCode: '28020',
+    city: 'Madrid',
+    phone: '914 999 111',
+    lat: 55,
+    lng: 25,
+  }
+];
